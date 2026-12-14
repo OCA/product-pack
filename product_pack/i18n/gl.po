@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:29+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__create_uid
@@ -156,14 +156,16 @@ msgstr "Pack CPU (Non Detallado - Prezo dos Compoñentes Totalizado)"
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_component_price
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_component_price
+#, fuzzy
 msgid "Pack Component Price"
-msgstr ""
+msgstr "Prezo dos compoñentes do paquete"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_type
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_type
+#, fuzzy
 msgid "Pack Display Type"
-msgstr ""
+msgstr "Tipo de visualización do paquete"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_modifiable
@@ -174,8 +176,9 @@ msgstr "Pack modificable"
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_modifiable_invisible
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_modifiable_invisible
+#, fuzzy
 msgid "Pack Modifiable Invisible"
-msgstr ""
+msgstr "Paquete modificable invisible"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_pc_detailed_components_product_template
@@ -235,8 +238,9 @@ msgstr "Produto"
 
 #. module: product_pack
 #: model:ir.model,name:product_pack.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: product_pack
 #: model:ir.model.constraint,message:product_pack.constraint_product_pack_line_product_uniq
@@ -262,10 +266,12 @@ msgstr "Cantidade"
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__pack_modifiable_invisible
 #: model:ir.model.fields,help:product_pack.field_product_template__pack_modifiable_invisible
+#, fuzzy
 msgid ""
 "Technical field in order to compute the availability of the Pack Modifiable "
 "field"
 msgstr ""
+"Campo técnico para calcular a dispoñibilidade do campo Paquete modificable"
 
 #. module: product_pack
 #: model:ir.model.fields.selection,name:product_pack.selection__product_template__pack_component_price__totalized
