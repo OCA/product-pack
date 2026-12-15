@@ -6,263 +6,326 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: product_pack
 #: model:ir.model.fields.selection,name:product_pack.selection__product_template__pack_type__detailed
+#, fuzzy
 msgid "Detailed"
-msgstr ""
+msgstr "Detallado"
 
 #. module: product_pack
 #: model:ir.model.fields.selection,name:product_pack.selection__product_template__pack_component_price__detailed
+#, fuzzy
 msgid "Detailed per component"
-msgstr ""
+msgstr "Detallado por compoñente"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__used_in_pack_line_ids
 #: model:ir.model.fields,field_description:product_pack.field_product_template__used_in_pack_line_ids
+#, fuzzy
 msgid "Found in packs"
-msgstr ""
+msgstr "Atopado en paquetes"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__pack_modifiable
 #: model:ir.model.fields,help:product_pack.field_product_template__pack_modifiable
+#, fuzzy
 msgid ""
 "If you check this field yo will be able to edit sale/purchase order line "
 "relate to its component"
 msgstr ""
+"Se marca esta caixa poderá editar as liñas dos pedidos de venda/compra "
+"relativas aos seus compoñentes"
 
 #. module: product_pack
 #: model:ir.model.fields.selection,name:product_pack.selection__product_template__pack_component_price__ignored
+#, fuzzy
 msgid "Ignored"
-msgstr ""
+msgstr "Ignorado"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_ok
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_ok
+#, fuzzy
 msgid "Is Pack?"
-msgstr ""
+msgstr "É un paquete?"
 
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__pack_ok
 #: model:ir.model.fields,help:product_pack.field_product_template__pack_ok
+#, fuzzy
 msgid "Is a Product Pack?"
-msgstr ""
+msgstr "É un pack de produto?"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: product_pack
 #: model:ir.model.fields.selection,name:product_pack.selection__product_template__pack_type__non_detailed
+#, fuzzy
 msgid "Non Detailed"
-msgstr ""
+msgstr "Non detallado"
 
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__pack_component_price
 #: model:ir.model.fields,help:product_pack.field_product_template__pack_component_price
+#, fuzzy
 msgid ""
 "On sale orders or purchase orders:\n"
 "* Detailed per component: Detail lines with prices.\n"
 "* Totalized in main product: Detail lines merging lines prices on pack (don't show component prices).\n"
 "* Ignored: Use product pack price (ignore detail line prices)."
 msgstr ""
+"En pedidos de venda ou pedidos de compra:\n"
+"* Detallado por compoñente: Detalla as liñas con prezos.\n"
+"* Totalizado no produto principal: Detalla as liñas mesturando os seus "
+"prezos no pack (non mostra os prezos dos compoñentes).\n"
+"* Ignorado: Úsase o prezo do pack (os prezos das liñas son ignorados)."
 
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__pack_type
 #: model:ir.model.fields,help:product_pack.field_product_template__pack_type
+#, fuzzy
 msgid ""
 "On sale orders or purchase orders:\n"
 "* Detailed: Display components individually in the sale order.\n"
 "* Non Detailed: Do not display components individually in the sale order."
 msgstr ""
+"En pedidos de venda ou pedidos de compra:\n"
+"* Detallado: Mostra os compoñentes individualmente nas liñas do pedido de "
+"venda/pedido de compra\n"
+"* Non detallado: Non mostra os compoñentes individualmente nas liñas do "
+"pedido de venda/pedido de compra."
 
 #. module: product_pack
 #: model_terms:ir.ui.view,arch_db:product_pack.product_template_form_view
+#, fuzzy
 msgid "Pack"
-msgstr ""
+msgstr "Empaquetar"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_cpu_detailed_components_product_template
+#, fuzzy
 msgid "Pack CPU (Detailed - Displayed Components Price)"
-msgstr ""
+msgstr "Pack CPU (detallado - prezo dos compoñentes mostrado)"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_cpu_detailed_ignored_product_template
+#, fuzzy
 msgid "Pack CPU (Detailed - Ignored Components Price)"
-msgstr ""
+msgstr "Pack CPU (detallado - prezo dos compoñentes ignorado)"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_cpu_detailed_totalized_product_template
+#, fuzzy
 msgid "Pack CPU (Detailed - Totalized Components Price)"
-msgstr ""
+msgstr "Pack CPU (detallado - prezo dos compoñentes totalizado)"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_cpu_non_detailed_product_template
+#, fuzzy
 msgid "Pack CPU (Non Detailed - Totalized Components Price)"
-msgstr ""
+msgstr "Pack CPU (non detallado - prezo dos compoñentes totalizado)"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_component_price
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_component_price
+#, fuzzy
 msgid "Pack Component Price"
-msgstr ""
+msgstr "Prezo dos compoñentes do paquete"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_type
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_type
+#, fuzzy
 msgid "Pack Display Type"
-msgstr ""
+msgstr "Tipo de visualización do paquete"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_modifiable
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_modifiable
+#, fuzzy
 msgid "Pack Modifiable"
-msgstr ""
+msgstr "Pack modificable"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_modifiable_invisible
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_modifiable_invisible
+#, fuzzy
 msgid "Pack Modifiable Invisible"
-msgstr ""
+msgstr "Paquete modificable invisible"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_pc_detailed_components_product_template
+#, fuzzy
 msgid "Pack PC (Detailed - Displayed Components Price)"
-msgstr ""
+msgstr "Pack PC (detallado - prezo dos compoñentes mostrado)"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_pc_detailed_ignored_product_template
+#, fuzzy
 msgid "Pack PC (Detailed - Ignored Components Price)"
-msgstr ""
+msgstr "Pack PC (detallado - prezo dos compoñentes ignorado)"
 
 #. module: product_pack
 #: model:product.template,name:product_pack.product_pack_pc_detailed_totalized_product_template
+#, fuzzy
 msgid "Pack PC (Detailed - Totalized Components Price)"
-msgstr ""
+msgstr "Pack PC (detallado - prezo dos compoñentes totalizado)"
 
 #. module: product_pack
 #: model_terms:ir.ui.view,arch_db:product_pack.product_pack_line_form
+#, fuzzy
 msgid "Pack Product Line"
-msgstr ""
+msgstr "Liña de produto pack"
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_product__pack_line_ids
 #: model:ir.model.fields,field_description:product_pack.field_product_template__pack_line_ids
 #: model_terms:ir.ui.view,arch_db:product_pack.nan_product_pack_form
 #: model_terms:ir.ui.view,arch_db:product_pack.product_template_only_form_view
+#, fuzzy
 msgid "Pack Products"
-msgstr ""
+msgstr "Produtos do pack"
 
 #. module: product_pack
 #. odoo-python
 #: code:addons/product_pack/models/product_template.py:0
+#, fuzzy
 msgid ""
 "Pack lines products company must be the same as the parent product company"
 msgstr ""
+"As liñas dos paquetes de produtos da empresa deben ser as mesmas que o "
+"produto pai da empresa"
 
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__used_in_pack_line_ids
 #: model:ir.model.fields,help:product_pack.field_product_template__used_in_pack_line_ids
+#, fuzzy
 msgid "Packs where product is used."
-msgstr ""
+msgstr "Paquetes nos que se utiliza o produto."
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__parent_product_id
+#, fuzzy
 msgid "Parent Product"
-msgstr ""
+msgstr "Produto pai"
 
 #. module: product_pack
 #: model:ir.model,name:product_pack.model_product_pricelist
+#, fuzzy
 msgid "Pricelist"
-msgstr ""
+msgstr "Tarifa"
 
 #. module: product_pack
 #: model:ir.model,name:product_pack.model_product_template
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: product_pack
 #: model:ir.model,name:product_pack.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: product_pack
 #: model:ir.model.constraint,message:product_pack.constraint_product_pack_line_product_uniq
+#, fuzzy
 msgid "Product must be only once on a pack!"
-msgstr ""
+msgstr "O produto debe estar só unha vez nun pack!"
 
 #. module: product_pack
 #: model:ir.model,name:product_pack.model_product_pack_line
+#, fuzzy
 msgid "Product pack line"
-msgstr ""
+msgstr "Liña de pack"
 
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__pack_line_ids
 #: model:ir.model.fields,help:product_pack.field_product_template__pack_line_ids
+#, fuzzy
 msgid "Products that are part of this pack."
-msgstr ""
+msgstr "Produtos que forman parte deste paquete."
 
 #. module: product_pack
 #: model:ir.model.fields,field_description:product_pack.field_product_pack_line__quantity
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: product_pack
 #: model:ir.model.fields,help:product_pack.field_product_product__pack_modifiable_invisible
 #: model:ir.model.fields,help:product_pack.field_product_template__pack_modifiable_invisible
+#, fuzzy
 msgid ""
 "Technical field in order to compute the availability of the Pack Modifiable "
 "field"
 msgstr ""
+"Campo técnico para calcular a dispoñibilidade do campo Paquete modificable"
 
 #. module: product_pack
 #: model:ir.model.fields.selection,name:product_pack.selection__product_template__pack_component_price__totalized
+#, fuzzy
 msgid "Totalized in main product"
-msgstr ""
+msgstr "Totalizado no produto principal"
 
 #. module: product_pack
 #. odoo-python
 #: code:addons/product_pack/models/product_pack_line.py:0
+#, fuzzy
 msgid ""
 "You cannot set recursive packs.\n"
 "Product id: %s"
 msgstr ""
+"Non pode establecer packs recursivos.\n"
+"ID do produto: %s"
 
 #. module: product_pack
 #: model_terms:ir.ui.view,arch_db:product_pack.product_template_only_form_view
+#, fuzzy
 msgid "You must save first to add pack lines"
-msgstr ""
+msgstr "Debe gardar primeiro para engadir liñas de paquete"
